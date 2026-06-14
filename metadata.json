@@ -1,0 +1,6 @@
+{
+  "name": "Global Bazaar Manchester Shopping Assistant",
+  "description": "An AI shopping assistant for Global Bazaar Manchester superstore assisting customers with checking produce, creating halal butchery counter tickets, and planning store visits.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
